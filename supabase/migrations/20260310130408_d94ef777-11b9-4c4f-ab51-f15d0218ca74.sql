@@ -1,0 +1,1 @@
+CREATE POLICY "Anyone can delete ip_logs" ON public.ip_logs FOR DELETE TO public USING (true);

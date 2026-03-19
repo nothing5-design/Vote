@@ -1,0 +1,1 @@
+ALTER TABLE public.required_channels ADD COLUMN channel_type text NOT NULL DEFAULT 'voter';

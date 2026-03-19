@@ -1,0 +1,1 @@
+ALTER TABLE public.contests ADD COLUMN multi_vote_detection boolean NOT NULL DEFAULT false;

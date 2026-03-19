@@ -1,0 +1,1 @@
+ALTER TABLE public.contestants ADD COLUMN telegram_user_id BIGINT NULL;

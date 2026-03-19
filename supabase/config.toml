@@ -1,0 +1,13 @@
+project_id = "xtymaeugedixrrexhvrp"
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.track-ip]
+verify_jwt = false
+
+[functions.set-webhook]
+verify_jwt = false
+
+[functions.check-channels]
+verify_jwt = false
